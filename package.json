@@ -25,6 +25,6 @@
   },
   "homepage": "https://github.com/rmak78/openclaw-pos#readme",
   "devDependencies": {
-    "wrangler": "^4.68.1"
+    "wrangler": "^4.90.0"
   }
 }
